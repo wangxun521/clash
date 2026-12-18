@@ -1,0 +1,4 @@
+# Wi-Fi Calling 香港卡 ePDG（UDP 500/4500，节点必须支持 UDP 转发）
+# ClubSIM：csl 网络（454-00）
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
+
