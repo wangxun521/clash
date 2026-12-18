@@ -1,0 +1,13 @@
+# Wi-Fi Calling 英国卡 ePDG（UDP 500/4500，节点必须支持 UDP 转发）
+# VOXI / ASDA Mobile：Vodafone UK 网络
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc089.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.vodafone.co.uk
+# CTExcel：EE 网络
+DOMAIN-SUFFIX,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc031.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc032.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc034.mcc234.pub.3gppnetwork.org
