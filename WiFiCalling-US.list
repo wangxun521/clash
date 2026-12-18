@@ -1,0 +1,8 @@
+# Wi-Fi Calling 美国卡 ePDG（UDP 500/4500，节点必须支持 UDP 转发）
+# Tello：T-Mobile US 网络
+DOMAIN-SUFFIX,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.mnc240.mcc310.pub.3gppnetwork.org
+
+
+
