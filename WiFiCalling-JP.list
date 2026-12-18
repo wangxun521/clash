@@ -1,0 +1,5 @@
+# Wi-Fi Calling 日本卡 ePDG（UDP 500/4500，节点必须支持 UDP 转发）
+# 乐天回游 eSIM：Rakuten Mobile（440-11）
+# 注：该 ePDG 域名公网解析为 127.0.0.1，乐天主要走 Rakuten Link App，标准 VoWiFi 可能拉不起来，规则先留着
+DOMAIN-SUFFIX,epdg.epc.mnc011.mcc440.pub.3gppnetwork.org
+
